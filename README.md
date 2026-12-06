@@ -1,6 +1,6 @@
 # from-code-to-production
 
-A series for the YouTube channel **DevOps Easy with Saif** (Egyptian Arabic, English tech terms): build one FastAPI project, **Site Monitor API**, and take it from code to production.
+A series for the YouTube channel **ورشة البرمجة** (Egyptian Arabic, English tech terms): build one FastAPI project, **Site Monitor API**, and take it from code to production.
 
 Channel: https://www.youtube.com/@warshet_barmaga
 
